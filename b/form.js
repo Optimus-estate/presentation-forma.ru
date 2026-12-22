@@ -65,7 +65,7 @@
   /* ── Каналы связи ── */
   var CH = T.ch;
   var form = $('pf'), nameI = $('f-name'), cI = $('f-contact'), hint = $('f-hint');
-  var ch = 'email', busy = false;
+  var ch = 'whatsapp', busy = false;
 
   function setErr(inp, msg) {
     var box = $(inp.id + '-err');
